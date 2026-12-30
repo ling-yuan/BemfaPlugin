@@ -1,0 +1,9 @@
+#pragma once
+
+#define IDD_SETTINGS 101
+#define IDD_SHUTDOWN 102
+#define IDC_UID 1001
+#define IDC_COMPUTER 1002
+#define IDC_MUSIC 1003
+#define IDC_STATE 1004
+#define IDC_COUNTDOWN 1005
